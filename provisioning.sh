@@ -46,6 +46,9 @@ CIVITAI_LORAS=(
     "Realism Engine|3109006"
     "Breast Size Slider|3131773"
     "Capitan01R Krea2 TextFusion Refusal-Reduction|3413867"
+    "Suspended / Lifted Double Penetration|3323436"
+    "Mounted Doggystyle DP|3156267"
+    "Penis Size Slider|3154138"
 )
 
 # "repo url"

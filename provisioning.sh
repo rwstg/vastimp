@@ -33,22 +33,37 @@ fi
 
 # "target_dir|url"
 HF_FILES=(
-    "diffusion_models|https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors"
-    "text_encoders|https://huggingface.co/John2386/fullgreed/resolve/515e482855cd0b08eb5a4c5ecb620247ceb21bdd/qwen3vl_4b_bf16.safetensors"
+    #"diffusion_models|https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors"
+    #"diffusion_models|https://huggingface.co/silveroxides/Kroma-Quant/resolve/main/kroma-v0.3.1-turbo-opd-int8-convrot.safetensors"
+    "diffusion_models|https://huggingface.co/jakethessmake/Krea-Kroma-v0.3.1-Turbo-OPD-ComfyUI-Quants/resolve/main/krea_kroma_v0.3.1_turbo_opd_int8_convrot.safetensors"
+    "diffusion_models|https://huggingface.co/kleitpon/lustify-v10-krea-turbo-int8-convrot/resolve/main/lustify-v10-krea-turbo-int8_convrot.safetensors"
+    #"text_encoders|https://huggingface.co/John2386/fullgreed/resolve/515e482855cd0b08eb5a4c5ecb620247ceb21bdd/qwen3vl_4b_bf16.safetensors"
+    "text_encoders|https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
     "vae|https://huggingface.co/Comfy-Org/Qwen-Image/resolve/main/split_files/vae/qwen_image_vae.safetensors"
 )
 
 # "name|civitai version ID"
 CIVITAI_LORAS=(
-    "Skin Detail|3097834"
-    "Realistic Slider|3066073"
-    "Detail Slider|3121642"
+	# NSFW
     "Realism Engine|3109006"
-    "Breast Size Slider|3131773"
+    "Anal Helper|3105253"
     "Capitan01R Krea2 TextFusion Refusal-Reduction|3413867"
+	
+	# Positions
     "Suspended / Lifted Double Penetration|3323436"
     "Mounted Doggystyle DP|3156267"
-    "Penis Size Slider|3154138"
+	
+	# Sliders
+    "Breast Size Slider|3131773"	
+    "Skin Detail|3097834"	
+    "Penis Size Slider|3154138"	
+    "Realistic Slider|3066073"
+    "Detail Slider|3121642"	
+    "Depth Charge|3379683"
+    "Leg Length Slider|3442797"
+	
+	# Misc
+    "Natural Emotions and Expressions|3462962"		
 )
 
 # "repo url"

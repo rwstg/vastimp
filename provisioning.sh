@@ -35,11 +35,15 @@ fi
 HF_FILES=(
     #"diffusion_models|https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors"
     #"diffusion_models|https://huggingface.co/silveroxides/Kroma-Quant/resolve/main/kroma-v0.3.1-turbo-opd-int8-convrot.safetensors"
-    "diffusion_models|https://huggingface.co/jakethessmake/Krea-Kroma-v0.3.1-Turbo-OPD-ComfyUI-Quants/resolve/main/krea_kroma_v0.3.1_turbo_opd_int8_convrot.safetensors"
+    #"diffusion_models|https://huggingface.co/jakethessmake/Krea-Kroma-v0.3.1-Turbo-OPD-ComfyUI-Quants/resolve/main/krea_kroma_v0.3.1_turbo_opd_int8_convrot.safetensors"
     "diffusion_models|https://huggingface.co/kleitpon/lustify-v10-krea-turbo-int8-convrot/resolve/main/lustify-v10-krea-turbo-int8_convrot.safetensors"
     #"text_encoders|https://huggingface.co/John2386/fullgreed/resolve/515e482855cd0b08eb5a4c5ecb620247ceb21bdd/qwen3vl_4b_bf16.safetensors"
     "text_encoders|https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
     "vae|https://huggingface.co/Comfy-Org/Qwen-Image/resolve/main/split_files/vae/qwen_image_vae.safetensors"
+
+    "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/Lilhar-000060.safetensors"
+    "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/fxydi-000060.safetensors"
+    "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/Tifroug-2ndAttempt-000060.safetensors"
 )
 
 # "name|civitai version ID"
@@ -47,7 +51,7 @@ CIVITAI_LORAS=(
 	# NSFW
     "Realism Engine|3109006"
     "Anal Helper|3105253"
-    "Capitan01R Krea2 TextFusion Refusal-Reduction|3413867"
+    #"Capitan01R Krea2 TextFusion Refusal-Reduction|3413867"
 	
 	# Positions
     "Suspended / Lifted Double Penetration|3323436"
@@ -55,15 +59,18 @@ CIVITAI_LORAS=(
 	
 	# Sliders
     "Breast Size Slider|3131773"	
-    "Skin Detail|3097834"	
     "Penis Size Slider|3154138"	
     "Realistic Slider|3066073"
-    "Detail Slider|3121642"	
     "Depth Charge|3379683"
     "Leg Length Slider|3442797"
+    "NSFW Helper Slider|3130045"
+    "Better Images / Prompt Slider|2933931"
+    #"Detail Slider|3121642"		
+    #"Skin Detail|3097834"		
 	
 	# Misc
     "Natural Emotions and Expressions|3462962"		
+    "krea2 panties aside|3414583"	# https://civitai.red/models/3009063/krea2-panties-aside?modelVersionId=3414583	
 )
 
 # "repo url"

@@ -44,6 +44,7 @@ HF_FILES=(
     "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/Lilhar-000060.safetensors"
     "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/fxydi-000060.safetensors"
     "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/Tifroug-2ndAttempt-000060.safetensors"
+    "loras|https://huggingface.co/rawasch/KreaCharLoras/resolve/main/Loyla-000060.safetensors"
 )
 
 # "name|civitai version ID"

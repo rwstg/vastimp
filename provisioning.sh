@@ -31,6 +31,10 @@ fi
 # Resources
 # ---------------------------------------------------------------------------
 
+# OTHER MODELS CMD LINE DOWNLOADS
+# Moody Krea 2 Mix v8: 25–30 steps; er_sde or euler; beta, beta57 or simple					
+# cd /workspace/ComfyUI/models/diffusion_models && curl -L -O -J "https://civitai.com/api/download/models/3327244?fileId=3213143&token=c4967d4950adf896d550e4c68d3ab730"
+
 # "target_dir|url"
 HF_FILES=(
     #"diffusion_models|https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors"
@@ -64,13 +68,11 @@ CIVITAI_LORAS=(
     "Depth Charge|3379683"
     "Leg Length Slider|3442797"
     "NSFW Helper Slider|3130045"
-    "Better Images / Prompt Slider|2933931"
     #"Detail Slider|3121642"		
     #"Skin Detail|3097834"		
 	
 	# Misc
     "Natural Emotions and Expressions|3462962"		
-    "krea2 panties aside|3414583"	# https://civitai.red/models/3009063/krea2-panties-aside?modelVersionId=3414583	
 )
 
 # "repo url"

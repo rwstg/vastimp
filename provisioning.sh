@@ -31,10 +31,6 @@ fi
 # Resources
 # ---------------------------------------------------------------------------
 
-# OTHER MODELS CMD LINE DOWNLOADS
-# Moody Krea 2 Mix v8: 25–30 steps; er_sde or euler; beta, beta57 or simple					
-# cd /workspace/ComfyUI/models/diffusion_models && curl -L -O -J "https://civitai.com/api/download/models/3327244?fileId=3213143&token=c4967d4950adf896d550e4c68d3ab730"
-
 # "target_dir|url"
 HF_FILES=(
     #"diffusion_models|https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors"

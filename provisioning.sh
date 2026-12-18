@@ -70,6 +70,8 @@ CIVITAI_LORAS=(
 	
 	# Misc
     "Natural Emotions and Expressions|3462962"		
+    "facial, bukkake and cum smeared|3258747"		
+    "krea2 equine penis|3209760"		
 )
 
 # "repo url"

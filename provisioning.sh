@@ -169,6 +169,22 @@ if [ ! -d "$COMFY" ]; then
     exit 1
 fi
 
+# Ensure JupyterLab is installed and running on port 8080
+if ! command -v jupyter-lab &> /dev/null && [ ! -f /venv/main/bin/jupyter-lab ]; then
+    /venv/main/bin/pip install --no-cache-dir jupyterlab
+fi
+
+if ! pgrep -f "jupyter-lab" > /dev/null; then
+    nohup /venv/main/bin/jupyter-lab \
+        --ip=0.0.0.0 \
+        --port=8080 \
+        --no-browser \
+        --allow-root \
+        --ServerApp.token='' \
+        --ServerApp.password='' \
+        > /var/log/jupyter.log 2>&1 &
+fi
+
 # Custom nodes first (quick), then downloads in parallel
 for repo in "${CUSTOM_NODES[@]}"; do
     install_node "$repo"
